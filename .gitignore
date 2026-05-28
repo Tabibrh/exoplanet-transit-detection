@@ -1,0 +1,16 @@
+# Jupyter Notebook checkpoints and internal autosave caches
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Local Python environments
+__pycache__/
+*.pyc
+.env/
+venv/
+
+# Heavy astronomical data formats (keeps your repo light)
+*.fits
+*.csv
+*.h5
+data/*
+!data/.gitkeep
